@@ -2700,28 +2700,7 @@ textarea.text-input {
 }
 
 
-.about-story-photo {
-  margin: 24px 0 0;
-  border-radius: var(--radius);
-  overflow: hidden;
-  box-shadow: var(--shadow);
-  border: 1px solid var(--line);
-  background: var(--paper);
-}
 
-.about-story-photo img {
-  width: 100%;
-  max-height: 360px;
-  object-fit: cover;
-  object-position: center 20%;
-}
-
-.about-story-photo figcaption {
-  padding: 12px 18px;
-  font-size: 13px;
-  color: var(--muted);
-  font-weight: 500;
-}
 
 @media (max-width: 860px) {
   .constitution-ticker {
